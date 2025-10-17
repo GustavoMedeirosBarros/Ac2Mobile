@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "903977361019",
+    "project_id": "ac2filmes-300d3",
+    "storage_bucket": "ac2filmes-300d3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:903977361019:android:1ca530fe8c2efe85b60cde",
+        "android_client_info": {
+          "package_name": "com.example.ac2filmes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5ZTZDi70TSkUdI_kewVyEi-W4KqJrF6I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
